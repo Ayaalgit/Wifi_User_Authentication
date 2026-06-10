@@ -1,6 +1,6 @@
 # WiFi User Authentication System
 
-print("=== USER REGISTRATION ===")
+print("=== USERS REGISTRATION ===")
 
 username = input("Create Username: ")
 password = input("Create Password: ")
